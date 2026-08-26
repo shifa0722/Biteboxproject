@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/1be34d6bad.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/style.css">
+    
+    <title>Document</title>
+</head>
+<body>
+       <header>
+        
+        <nav>
+            <img src="images/logo.png.jpg" alt="Bite Box Logo">
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+
+                <li class="login-btn"><a href="login.html">login<i class="fa-solid fa-arrow-right-to-bracket"></i>
+</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="login-form">
+        <div class="login-box">
+            <h2> Login to bite<span>box</span></h2>
+            <!-- <form>
+                <input type="email" placeholder="enter email" required>
+                <input type="password" placeholder="enter password" required>
+                <button>login</button>
+            </form> -->
+            <form>
+                <input type="email" placeholder="enter email" required id="email">
+                <input type="password" placeholder="enter password" required id="password">
+                <button onclick="login()" type="button">login</button>
+
+            </form>
+            <p id="error" style="color: red;"></p>
+            <p><a href="signup.htm"> forgot password</a></p>
+            <p> Dont have an account? <a href="signup.html"> signup</a></p>
+        </div>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+</html>
